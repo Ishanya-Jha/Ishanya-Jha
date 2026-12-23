@@ -91,19 +91,33 @@ I enjoy working across the stack, exploring backend architecture, solving progra
 
 A full-stack AI-powered cooking assistant combining generative AI, personalized meal planning, nutrition estimation, and Retrieval-Augmented Generation.
 
+**Features:**
+
 - Gemini-powered recipe generation using available ingredients and dietary preferences.
 - JWT authentication and complete recipe CRUD operations.
-- Nutrition estimation and personalized meal planning.
-- Automated shopping-list generation.
-- PDF, TXT, and Markdown cookbook ingestion.
+- Nutrition estimation endpoint.
+- Personalized meal planning and automated shopping-list generation.
+- Cookbook ingestion supporting PDF, TXT, and Markdown.
 - RAG pipeline using ChromaDB and Sentence Transformers.
-- React, Vite, Node.js, Express, MongoDB, and FastAPI.
+- Context-aware cookbook chat using retrieved document content.
+- Responsive React dashboard.
 
-**Status:** Deployed · Active Testing & Development
+**Technology:** React, Vite, Node.js, Express, MongoDB, Python, FastAPI, Gemini API, ChromaDB.
+
+**Deployment & Testing:** Deployed and undergoing active testing and development.
 
 **Current Work:** Testing Gemini integration and investigating intermittent HTTP 503 (Service Unavailable) errors affecting AI-powered features.
 
-<a href="https://chef-kart-ai.vercel.app">Live Demo ↗</a> · <a href="https://github.com/Ishanya-Jha/ChefKart-AI">GitHub Repository ↗</a>
+<div align="center">
+
+<a href="https://chef-kart-ai.vercel.app">
+  <img src="https://img.shields.io/badge/Live%20Demo-View%20Application-49346F?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://github.com/Ishanya-Jha/ChefKart-AI">
+  <img src="https://img.shields.io/badge/GitHub-Source%20Code-21152F?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
 
 </td>
 </tr>
@@ -123,6 +137,7 @@ A job search platform developed during my web development internship.
 <a href="https://github.com/Ishanya-Jha/DG-Interns-Hub/tree/main/Week-7-Web-Development">View Repository ↗</a>
 
 </td>
+
 <td width="50%" valign="top">
 
 <h3>✦ Furnisher's</h3>
@@ -209,6 +224,8 @@ An authentication-focused backend project demonstrating essential web security p
 
 - **Bachelor of Computer Applications (BCA)**  
   2022–2025 | 73.87%
+
+**Certifications:**
 
 - Google Cybersecurity Professional Certificate
 - HackerRank C++ Certificate
