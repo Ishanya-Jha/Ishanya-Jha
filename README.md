@@ -1,5 +1,4 @@
- 
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:21152F,50:49346F,100:263D78&text=ISHANYA%20JHA&fontColor=F5EDFF&fontSize=54&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20DEVELOPER&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
 
@@ -26,13 +25,14 @@
 
 ---
 
-## `01`  About Me
+## `01` About Me
 
 ```yaml
 name: Ishanya Jha
 role: Software Engineer | Full-Stack Developer
 education: MCA (2025–2027)
 university: CSVTU
+
 current_focus:
   - Full-Stack Development
   - Backend Engineering
@@ -48,7 +48,7 @@ I'm an MCA student focused on building practical software, strengthening my engi
 
 I enjoy working across the stack, exploring backend architecture, solving programming problems, and experimenting with AI-powered applications.
 
-## `02`  Tech Stack
+## `02` Tech Stack
 
 <div align="center">
 
@@ -74,66 +74,81 @@ I enjoy working across the stack, exploring backend architecture, solving progra
 <img src="https://img.shields.io/badge/JWT%20Authentication-21152F?style=flat-square&logo=jsonwebtokens&logoColor=B9A2F5"/>
 <img src="https://img.shields.io/badge/Gemini%20API-21152F?style=flat-square&logo=googlegemini&logoColor=B9A2F5"/>
 <img src="https://img.shields.io/badge/Mongoose-21152F?style=flat-square&logo=mongoose&logoColor=B9A2F5"/>
+<img src="https://img.shields.io/badge/ChromaDB-21152F?style=flat-square&logoColor=B9A2F5"/>
+<img src="https://img.shields.io/badge/Sentence%20Transformers-21152F?style=flat-square&logoColor=B9A2F5"/>
 
 </div>
 
-## `03`  Featured Projects
+## `03` Featured Projects
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" width="100%" valign="top">
 
 <h3>✦ ChefKart AI</h3>
 
-An AI-powered recipe and meal-planning application.
+**AI-Powered Recipe Generation · Smart Meal Planning · Cookbook RAG**
 
-- AI-assisted recipe generation
-- Meal planning and shopping lists
-- React, Node.js and MongoDB
-- FastAPI and Gemini integration
+A full-stack AI-powered cooking assistant combining generative AI, personalized meal planning, nutrition estimation, and Retrieval-Augmented Generation.
 
-**Status:** In development
+- Gemini-powered recipe generation using available ingredients and dietary preferences.
+- JWT authentication and complete recipe CRUD operations.
+- Nutrition estimation and personalized meal planning.
+- Automated shopping-list generation.
+- PDF, TXT, and Markdown cookbook ingestion.
+- RAG pipeline using ChromaDB and Sentence Transformers.
+- React, Vite, Node.js, Express, MongoDB, and FastAPI.
+
+**Status:** Deployed · Active Testing & Development
+
+**Current Work:** Testing Gemini integration and investigating intermittent HTTP 503 (Service Unavailable) errors affecting AI-powered features.
+
+<a href="https://chef-kart-ai.vercel.app">Live Demo ↗</a> · <a href="https://github.com/Ishanya-Jha/ChefKart-AI">GitHub Repository ↗</a>
 
 </td>
+</tr>
+
+<tr>
 <td width="50%" valign="top">
 
 <h3>✦ JobConnect</h3>
 
-A job search platform built during my web development internship.
+A job search platform developed during my web development internship.
 
-- Job listings and search
-- Category and work-mode filters
-- Bookmark functionality
-- Responsive React interface
+- Job listings and search.
+- Category and work-mode filters.
+- Bookmark functionality.
+- Responsive React interface.
 
 <a href="https://github.com/Ishanya-Jha/DG-Interns-Hub/tree/main/Week-7-Web-Development">View Repository ↗</a>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <h3>✦ Furnisher's</h3>
 
-A furniture shop management project.
+A furniture shop management application.
 
-- Product and inventory management
-- Database integration
-- VB.NET and MS Access
+- Product and inventory management.
+- Database integration.
+- VB.NET and MS Access.
 
 <a href="https://github.com/Ishanya-Jha/DG-Interns-Hub/tree/main/Week-3-Web-Development">View Repository ↗</a>
 
 </td>
-<td width="50%" valign="top">
+</tr>
+
+<tr>
+<td colspan="2" width="100%" valign="top">
 
 <h3>✦ SecureAccess</h3>
 
-An authentication-focused backend project.
+An authentication-focused backend project demonstrating essential web security practices.
 
-- User authentication
-- Password hashing
-- JWT-based authorization
-- Backend security practices
+- User authentication.
+- Password hashing.
+- JWT-based authorization.
+- Backend security practices.
 
 <a href="https://github.com/Ishanya-Jha/DG-Interns-Hub">Explore GitHub Projects ↗</a>
 
@@ -141,7 +156,7 @@ An authentication-focused backend project.
 </tr>
 </table>
 
-## `04`  HackerRank & Problem Solving
+## `04` HackerRank & Problem Solving
 
 <div align="center">
 
@@ -165,7 +180,7 @@ An authentication-focused backend project.
 
 </div>
 
-## `05`  GitHub Activity
+## `05` GitHub Activity
 
 <div align="center">
 
@@ -179,7 +194,7 @@ An authentication-focused backend project.
 
 </div>
 
-## `06`  Contributions
+## `06` Contributions
 
 <div align="center">
 
@@ -187,7 +202,7 @@ An authentication-focused backend project.
 
 </div>
 
-## `07`  Education & Certifications
+## `07` Education & Certifications
 
 - **Master of Computer Applications (MCA)**  
   2025–2027 | CSVTU | CPI: 8.75/10
@@ -206,4 +221,11 @@ An authentication-focused backend project.
 ### Let's build something meaningful.
 
 <a href="mailto:ishanyajha172@gmail.com">
-  <img src="https://img.shields.io/badge/Let's
+  <img src="https://img.shields.io/badge/Let's%20Connect-21152F?style=for-the-badge&logo=gmail&logoColor=B9A2F5"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:263D78,50:49346F,100:21152F&section=footer" width="100%"/>
+
+</div>
