@@ -238,7 +238,19 @@ An authentication-focused backend project demonstrating essential web security p
 ### Let's build something meaningful.
 
 <a href="mailto:ishanyajha172@gmail.com">
-  <img src="https://img.shields.io/badge/Let's%20Connect-21152F?style=for-the-badge&logo=gmail&logoColor=B9A2F5"/>
+  <img src="https://img.shields.io/badge/Let's%20Connect-21152F?style=for-the-badge&logo=gmail&logoColor=B9A2F5" alt="Let's Connect via Email"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/Ishanya-Jha">
+  <img src="https://img.shields.io/badge/GitHub-21152F?style=flat-square&logo=github&logoColor=F5EDFF"/>
+</a>
+<a href="https://www.linkedin.com/in/ishanya-jha-9279b324a/">
+  <img src="https://img.shields.io/badge/LinkedIn-49346F?style=flat-square&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:ishanyajha172@gmail.com">
+  <img src="https://img.shields.io/badge/Email-263D78?style=flat-square&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
